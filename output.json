@@ -1,0 +1,34 @@
+[
+  "checkmk.fqdn.local" : {
+    "cpu": [
+      "0": {
+        "utilization": 52.9
+      },
+      "1": {
+        "utilization": 32.4
+      }
+    ],
+    "disk": [
+      "/": {
+        "total": 53687091200,
+        "free": 32212254720,
+        "used": 21474836480
+      }
+    ],
+    "interface": [
+      "2": {
+        "in": 1110,
+        "out": 6050
+        // Bandwith: in bytes/second
+      }
+    ],
+    "memory": [
+      "total": 8589934592,
+      "used": 2254857830,
+      "available": 596523235
+    ]
+  },
+  "server1.fqdn.local": {
+
+  }
+]
